@@ -1,1 +1,31 @@
 # development-workflow
+
+個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。初版 v0.1.0（2026-11-22）。最初の参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
+
+## 使い方
+1. [原則](docs/PRINCIPLES.md) と [標準フロー](docs/DEVELOPMENT_WORKFLOW.md) を読む。
+2. [導入ガイド](docs/ADOPTION.md) に従い、自分のリポジトリに [AGENTS テンプレート](templates/AGENTS.md) と [実行手順テンプレート](templates/AI_WORKFLOW.md) をコピーして、**固有部分を編集**する。
+3. Issue・実装・検証・配備・実績の記録をプロジェクト内で運用する。
+4. 改善が生じたら [継続改善ルール](docs/IMPROVEMENT.md) に従って共通化を検討する。
+
+## 役割別の正本
+| 目的 | 正本 |
+|---|---|
+| プロジェクト共通の考え方 | [PRINCIPLES](docs/PRINCIPLES.md) |
+| 開発時の具体的な流れ | [DEVELOPMENT_WORKFLOW](docs/DEVELOPMENT_WORKFLOW.md) |
+| AI分担 | [AI_COLLABORATION](docs/AI_COLLABORATION.md) |
+| Issue管理 | [ISSUE_MANAGEMENT](docs/ISSUE_MANAGEMENT.md) |
+| 検証 | [TESTING](docs/TESTING.md) |
+| 配備・公開・復旧 | [RELEASE](docs/RELEASE.md) |
+| 安全 | [SECURITY](docs/SECURITY.md) |
+| テンプレート導入 | [ADOPTION](docs/ADOPTION.md) |
+| 変更提案と取り込み | [IMPROVEMENT](docs/IMPROVEMENT.md) |
+
+このリポジトリは**テンプレート・原則の正本**。各プロジェクトの最新仕様・承認・実施結果・環境状態の正本ではない。各プロジェクト内の `AGENTS.md` と `docs/AI_WORKFLOW.md` は、そのプロジェクトの実行ルールとして独立して維持する。
+
+## 初期事例と移行
+- [回答しますから抽出した判断](examples/kaitousimasu.md)
+- 次の検証対象：岡大AIStudio `circle-website`（実際のリポジトリ存在・内容は導入前に確認）。
+- **現時点で本リポジトリの作成だけでは、他のリポジトリの手順は変更されない。**
+
+履歴：[CHANGELOG](CHANGELOG.md)。ライセンス未設定のため、第三者向け再配布・利用条件は別途決定する。

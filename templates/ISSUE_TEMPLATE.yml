@@ -1,0 +1,35 @@
+name: 作業
+description: 成果単位で作業を管理する
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種別
+      options: [task, management, learning]
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 優先度
+      options: [P0, P1, P2, P3, "対象外"]
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目的と完了条件
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 現状・決定済み・根拠
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: 残作業・依存・承認境界
+    validations:
+      required: false
