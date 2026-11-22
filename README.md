@@ -1,11 +1,11 @@
 # development-workflow
 
-個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。初版 v0.1.0（2026-11-22）。最初の参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
+個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。v0.1.1（2026-11-22、試験運用版）。最初の参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
 
 ## 使い方
 1. [原則](docs/PRINCIPLES.md) と [標準フロー](docs/DEVELOPMENT_WORKFLOW.md) を読む。
 2. [導入ガイド](docs/ADOPTION.md) に従い、自分のリポジトリに [AGENTS テンプレート](templates/AGENTS.md) と [実行手順テンプレート](templates/AI_WORKFLOW.md) をコピーして、**固有部分を編集**する。
-3. Issue・実装・検証・配備・実績の記録をプロジェクト内で運用する。
+3. 必要に応じ、[Issueテンプレート](templates/ISSUE_TEMPLATE.yml) を `.github/ISSUE_TEMPLATE/task.yml` として配置する。Issue・実装・検証・配備・実績の記録をプロジェクト内で運用する。
 4. 改善が生じたら [継続改善ルール](docs/IMPROVEMENT.md) に従って共通化を検討する。
 
 ## 役割別の正本
@@ -20,6 +20,8 @@
 | 安全 | [SECURITY](docs/SECURITY.md) |
 | テンプレート導入 | [ADOPTION](docs/ADOPTION.md) |
 | 変更提案と取り込み | [IMPROVEMENT](docs/IMPROVEMENT.md) |
+
+**必須の不変原則**（秘密・データ保護、承認境界、虚偽報告の禁止）と、**各プロジェクトで選ぶ運用手段**（Issue、CI、PR、検証環境、AI利用）の区別は [原則](docs/PRINCIPLES.md) に記す。
 
 このリポジトリは**テンプレート・原則の正本**。各プロジェクトの最新仕様・承認・実施結果・環境状態の正本ではない。各プロジェクト内の `AGENTS.md` と `docs/AI_WORKFLOW.md` は、そのプロジェクトの実行ルールとして独立して維持する。
 

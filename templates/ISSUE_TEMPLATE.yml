@@ -1,6 +1,14 @@
 name: 作業
-description: 成果単位で作業を管理する
+description: 成果・継続管理・学習を必要最小限で記録する
 body:
+  - type: markdown
+    attributes:
+      value: |
+        既存Issueと重複しないことを確認し、独立したゴール単位で作る。
+        優先度P0〜P3は原則taskだけに設定する。
+        managementとlearningでは優先度「対象外」を選ぶ。
+        管理中の緊急作業には必要に応じて別taskを用意する。
+        プロジェクト独自の運用方式がある場合はそちらを優先する。
   - type: dropdown
     id: kind
     attributes:
@@ -11,14 +19,15 @@ body:
   - type: dropdown
     id: priority
     attributes:
-      label: 優先度
-      options: [P0, P1, P2, P3, "対象外"]
+      label: 優先度（taskのみP0〜P3。management／learningは対象外）
+      options: ["対象外", P0, P1, P2, P3]
     validations:
       required: true
   - type: textarea
     id: goal
     attributes:
       label: 目的と完了条件
+      description: managementは監視する対象、learningは学習目標でもよい
     validations:
       required: true
   - type: textarea

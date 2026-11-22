@@ -1,6 +1,12 @@
 # AGENTS.md — <プロジェクト名> の共通AIルール
 
-共通原則の参考：[development-workflow](https://github.com/kanata-projects/development-workflow) v0.1.0。**このファイルが本プロジェクトの短い開始ルールの正本**。詳細は `docs/AI_WORKFLOW.md`。
+共通原則の参考：[development-workflow](https://github.com/kanata-projects/development-workflow)。
+
+- 共通手順：`kanata-projects/development-workflow`
+- 採用版：`v0.1.1`（実際に導入した版へ変更）
+- 独自変更：`<追加・変更・不採用とした共通ルールの要約または固有文書へのリンク>`
+
+**このファイルが本プロジェクトの短い開始ルールの正本**。詳細は `docs/AI_WORKFLOW.md`。
 
 ## ゴールと役割
 - 目的：<このプロジェクトの目的>
@@ -13,12 +19,12 @@
 1. 今回の依頼→本ファイル→関連Issue→必要な実コード/環境→必要な分野別文書の順に確認。
 2. ゴールと完了条件を固定し、既存Issueを優先。工程ごとにIssueを増やさない。
 3. 承認済みで安全な作業は一括実行し、必要な検証を行う。
-4. 結果は対象Issueへ記録。PASS/FAIL/NOT RUNと各環境の状態を区別。
+4. 結果は対象Issueまたは定めた記録の正本へ記録。PASS/FAIL/NOT RUNと各環境の状態を区別。
 
 ## 開発・安全ルール
 - Git運用：<main直接／branchとPR／他>
 - 検証環境：<有無と名称>／本番：<環境名と公開範囲>
-- CI：<実際に必須のチェック>
+- CI：<有無、実際に必須のチェック、CIがなければ代替検証>
 - 本番反映・権限/データ変更・破壊的操作・課金は、対象・影響・復旧策を示した明示承認が必要。
 - 秘密情報や個人情報を保護し、未実行を成功と記録しない。
 
