@@ -1,6 +1,6 @@
 # development-workflow
 
-個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。v0.1.1（2026-11-22、試験運用版）。最初の参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
+個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。v0.1.2（2026-11-25、試験運用版）。最初の参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
 
 ## 使い方
 1. [原則](docs/PRINCIPLES.md) と [標準フロー](docs/DEVELOPMENT_WORKFLOW.md) を読む。
