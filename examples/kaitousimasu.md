@@ -15,3 +15,6 @@
 主要参照：`AGENTS.md`、`docs/AI_WORKFLOW.md`、`docs/CODEX_PROMPT_TEMPLATE.md`、`docs/DOCS_INDEX.md`、`.github/ISSUE_TEMPLATE/task.yml`、`docs/PRODUCTION.md`。
 
 初回移行の注意：本共通リポジトリの新設は、回答します側の既存承認や本番設定の更新を意味しない。
+
+## 2026-11-27の振り返りからの追加教訓
+[開発総括・反省](https://github.com/kanata-projects/kaitousimasu/blob/main/docs/research/2026-11-27-project-retrospective.md)（参照権限が必要）。需要確認前の機能拡張、重複管理、細分化した承認を反省。現行手順の一括実行・保留判定・正本管理を維持し、最小限の製品を安全に検証する計画と目的起点の優先順位を汎用の推奨事項として追加。特定サービスの設定、評価点、過去の実績は共通ルールにしない。
