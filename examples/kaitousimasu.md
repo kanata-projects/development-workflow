@@ -9,7 +9,7 @@
 | 本人/ChatGPT/Codexを区別 | 責任者・補助AI・実装担当の境界 | 特定のAIサービスの利用強制 |
 | PASS/FAIL/NOT RUN、CI/Alpha/Productionを区別 | 検証した事実だけを記録 | CIのテスト数や環境の古い値 |
 | 本番Promote、DB変更・削除は別承認 | 重要変更の承認と復旧を明文化 | Vercel/Supabase固有の操作 |
-| mainのみ／PRなし | まずGit運用を明文化 | 単独開発固有のmain直更新必須化 |
+| mainのみ／PRなし | 個人開発はmainのみを標準化（v0.1.4） | チーム開発へのmain直更新の強制 |
 | 既存の各種テストとGitHub Actions | 変更に応じた品質ゲート | Next.js・Supabase専用テスト |
 
 主要参照：`AGENTS.md`、`docs/AI_WORKFLOW.md`、`docs/CODEX_PROMPT_TEMPLATE.md`、`docs/DOCS_INDEX.md`、`.github/ISSUE_TEMPLATE/task.yml`、`docs/PRODUCTION.md`。
