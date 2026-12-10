@@ -34,12 +34,14 @@ body:
   - type: textarea
     id: current
     attributes:
-      label: 現状・決定済み・根拠
+      label: 現行状態・決定済み・最新証跡
+      description: 状態と根拠を更新し、過去の詳細はコメント等へ
     validations:
       required: true
   - type: textarea
     id: next
     attributes:
-      label: 残作業・依存・承認境界
+      label: 残作業・必要性・依存・承認境界
+      description: なぜ今必要か、保留時は再開条件
     validations:
       required: false
