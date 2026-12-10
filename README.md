@@ -1,6 +1,6 @@
 # development-workflow
 
-個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。v0.2.0（2026-12-10、試験運用版）。参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) と [MailFV](https://github.com/kanata-projects/message-app) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
+個人・チームのソフトウェア／AI／ロボット開発に再利用する**開発手順の共通原則とテンプレート**。v0.2.1（2026-12-10、試験運用版）。参考事例は [回答します](https://github.com/kanata-projects/kaitousimasu) と [MailFV](https://github.com/kanata-projects/message-app) です。プロジェクト固有の運用や技術設定を無条件でコピーしません。
 
 Git運用の標準は **個人開発＝mainのみ（ブランチ作成・PRなし）、複数人開発＝作業ブランチとPR**。既存の保護・公開承認ルールや明示された例外は優先する。詳細は [共通原則](docs/PRINCIPLES.md#git運用の標準)。
 

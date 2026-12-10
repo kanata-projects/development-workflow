@@ -35,7 +35,7 @@ body:
     id: current
     attributes:
       label: 現行状態・決定済み・最新証跡
-      description: 状態と根拠を更新し、過去の詳細はコメント等へ
+      description: 設定確認と実動作検証、確認者・方法・対象環境・日付を区別し、過去の詳細は具体的な証跡リンクへ
     validations:
       required: true
   - type: textarea
