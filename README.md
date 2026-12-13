@@ -13,6 +13,8 @@ Git運用の標準は **個人開発＝mainのみ（ブランチ作成・PRな�
 | [AI実装委任型（既存）](docs/DEVELOPMENT_WORKFLOW.md) | 本人または明示委任されたCodex | 調査・設計相談・実装・検証・レビュー | 効率よく開発を進めたいとき |
 | [人間主導・AI補佐型（新規）](docs/HUMAN_LED_WORKFLOW.md) | **本人** | 調査補助・考え方の説明・設計評価・コードレビュー | 自分の実装力を高めながら製品を作りたいとき |
 
+人間主導方式では **開発／学習／レビューの3つの会話モード**を意図に応じて切り替えられます。学習中に開発位置を見失わないため、進捗は各プロジェクトのIssueを正本とし、復帰時に再確認します。詳しくは [学習・開発・レビューモード](docs/LEARNING_WORKFLOW.md)。
+
 既存方式はそのまま維持します。どちらを採用するかは**各プロジェクトのAGENTS.mdに明記**し、作業ごとに例外的なAI実装委任も可能です。共通リポジトリに方式を追加しただけでは、既存プロジェクトの設定は切り替わりません。安全・承認・品質の共通原則は両方式に適用します。
 
 ## 使い方
@@ -28,6 +30,7 @@ Git運用の標準は **個人開発＝mainのみ（ブランチ作成・PRな�
 | 開発計画・技術選定・具体的な流れ | [DEVELOPMENT_WORKFLOW](docs/DEVELOPMENT_WORKFLOW.md) |
 | AI分担・次作業の説明・外部連携 | [AI_COLLABORATION](docs/AI_COLLABORATION.md) |
 | Issue管理 | [ISSUE_MANAGEMENT](docs/ISSUE_MANAGEMENT.md) |
+| 人間主導の学習・開発・レビュー切替 | [LEARNING_WORKFLOW](docs/LEARNING_WORKFLOW.md) |
 | 検証 | [TESTING](docs/TESTING.md) |
 | 配備・公開・復旧 | [RELEASE](docs/RELEASE.md) |
 | 安全 | [SECURITY](docs/SECURITY.md) |
